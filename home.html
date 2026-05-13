@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+</head>
+<body>
+<h1>Home</h1>
+<p>Welcome to the Home Page</p>
+<a href="http://localhost:3000/contact" style="">Contact</a>
+<a href="http://localhost:3000/about">About</a>
+
+<form action="/submit" method="POST">
+    <div style="margin-bottom: 10px;">
+        <label for="name">Ім'я:</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+    <div style="margin-bottom: 10px;">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+    <button type="submit">Відправити на сервер</button>
+</form>
+</body>
+</html>
